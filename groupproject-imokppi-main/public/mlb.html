@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WATCH Sports - MLB Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Header Container (Dynamically Loaded) -->
+<div id="header-container"></div>
+
+<!-- MLB Home Content -->
+<section id="mlb-home">
+    <!-- Featured Story Section -->
+    <div class="featured-story">
+        <div class="featured-header">
+            <span>MLB Highlights</span>
+        </div>
+        <img src="images/mlb_featured.jpg" alt="MLB Highlights" class="featured-image">
+        <div class="headline-content">
+            <h2>MLB Season Recap: Top Teams and Players of the Year</h2>
+            <p>The most exciting moments from this year's MLB season.</p>
+            <span class="author-info">24h &bull; John Doe</span>
+        </div>
+    </div>
+    
+    <!-- Latest MLB News Section -->
+    <div class="mlb-content">
+        <h2>Top MLB Headlines</h2>
+        <ul class="news-list">
+            <li>Yankees secure thrilling win against the Red Sox.</li>
+            <li>Dodgers star breaks home run record in playoffs.</li>
+            <li>A’s announce plans for new stadium in Las Vegas.</li>
+            <li>Giants and Padres face off in a wild 13-inning game.</li>
+            <li>Astros pitcher dominates in 2-hit shutout performance.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- JavaScript for Header and MLB Content -->
+<script src="scripts/header.js"></script>
+<script src="scripts/mlbData.js"></script>
+<script>
+    initSportData("mlb"); // Initialize MLB data
+</script>
+

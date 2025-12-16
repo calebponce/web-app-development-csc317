@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WATCH Sports - NHL Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="scripts/header.js" defer></script>
+    <script src="scripts/menu.js" defer></script>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+    <div class="menu-container">
+        <div class="hamburger-menu" onclick="toggleMenu()">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <img src="images/watch_logo.png" alt="WATCH Logo" class="logo" onclick="window.location.href='index.html'">
+    </div>
+</div>
+
+<!-- Dropdown Menu -->
+<div id="dropdown-menu" class="dropdown-menu">
+    <a href="index.html">Home</a>
+    <a href="nfl.html">NFL</a>
+    <a href="nba.html">NBA</a>
+    <a href="mlb.html">MLB</a>
+    <a href="nhl.html" class="active">NHL</a>
+</div>
+
+<!-- NHL Navigation Bar -->
+<div class="sport-nav">
+    <nav class="sport-nav-links">
+        <a href="nhl.html" class="active">Home</a>
+        <a href="nhl_scores.html">Scores</a>
+        <a href="nhl_schedule.html">Schedule</a>
+        <a href="nhl_standings.html">Standings</a>
+    </nav>
+</div>
+
+<!-- NHL Home Content -->
+<section id="nhl-home">
+    <!-- Featured Story Section -->
+    <div class="featured-story">
+        <div class="featured-header">
+            <span>NHL Highlights</span>
+        </div>
+        <img src="images/nhl_featured.jpg" alt="NHL Highlights" class="featured-image">
+        <div class="headline-content">
+            <h2>NHL Season Recap: Best Teams and Players</h2>
+            <p>Catch up on the most thrilling moments from this year's NHL season.</p>
+            <span class="author-info">24h &bull; Jane Doe</span>
+        </div>
+    </div>
+    
+    <!-- Latest NHL News Section -->
+    <div class="nhl-content">
+        <h2>Top NHL Headlines</h2>
+        <ul class="news-list">
+            <li>Maple Leafs secure a victory in an intense matchup.</li>
+            <li>Lightning star scores a hat-trick in overtime thriller.</li>
+            <li>Bruins announce major lineup changes ahead of playoffs.</li>
+            <li>Golden Knights win a close game against the Avalanche.</li>
+            <li>Rangers dominate with a strong offensive performance.</li>
+        </ul>
+    </div>
+</section>
+
+</body>
+</html>
+

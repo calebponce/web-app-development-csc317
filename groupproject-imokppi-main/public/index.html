@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WATCH Sports - Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Sidebar (Hidden by Default) -->
+<div id="sidebar" class="sidebar">
+    <div class="sidebar-header">
+        <span class="close-btn" onclick="toggleSidebar()">&#10005;</span> <!-- Close icon -->
+        <img src="images/watch_logo.png" alt="WATCH Logo" class="sidebar-logo">
+    </div>
+    <div class="sidebar-menu">
+        <a href="search.html" class="sidebar-link">Search</a>
+        
+        <!-- Sports Menu with Expandable Section -->
+        <div class="sidebar-link" onclick="toggleSportsMenu()">
+            Sports &#9662; <!-- Down arrow to indicate dropdown -->
+        </div>
+        <div id="sports-menu" class="sports-menu">
+            <a href="nba.html">NBA</a>
+            <a href="nfl.html">NFL</a>
+            <a href="mlb.html">MLB</a>
+            <a href="nhl.html">NHL</a>
+            <a href="soccer.html">Soccer</a>
+        </div>
+    </div>
+</div>
+
+<!-- Top Bar with Logo and Menu Icon -->
+<div class="top-bar">
+    <div class="menu-icon" onclick="toggleSidebar()">
+        <span>&#9776;</span> <!-- Three-line menu icon -->
+    </div>
+    <img src="images/watch_logo.png" alt="WATCH Logo" class="logo">
+    <div class="top-bar-icons">
+        <!-- Search Icon -->
+        <span class="icon" onclick="openModal('searchModal')">🔍</span>
+        
+        <!-- Person Icon -->
+        <span class="icon" onclick="openModal('loginModal')">𖨆</span>
+    </div>
+    
+    
+    <!-- Search Modal -->
+<div id="searchModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('searchModal')">&times;</span>
+        <h2>Search WATCH Sports</h2>
+        <input type="text" id="searchInput" placeholder="Search for scores, teams, or highlights...">
+        <button onclick="performSearch()">Search</button>
+    </div>
+</div>
+
+<!-- Login/Signup Modal -->
+<div id="loginModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('loginModal')">&times;</span>
+        <h2>Login or Signup</h2>
+        <form>
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Enter your username" required>
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter your password" required>
+            <button type="submit">Login</button>
+            <p>Don't have an account? <a href="#" onclick="showSignup()">Sign up</a></p>
+        </form>
+    </div>
+</div>
+
+</div>
+
+<!-- Bottom Navigation Bar for Home Page -->
+<div class="sport-nav">
+    <span class="selected-sport">Home</span>
+    <nav class="sport-nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="nba.html">NBA</a>
+        <a href="nfl.html">NFL</a>
+        <a href="mlb.html">MLB</a>
+        <a href="nhl.html">NHL</a>
+        <a href="soccer.html">Soccer</a>
+    </nav>
+</div>
+
+<!-- Main Content for Home Page -->
+<main>
+    <!-- Welcome Section -->
+    <section class="welcome-section">
+        <h1>Welcome to WATCH Sports</h1>
+        <p>Your go-to source for sports scores, highlights, and news.</p>
+    </section>
+
+    <!-- Sports Links Section -->
+    <section class="sports-links">
+        <h2>Select a Sport</h2>
+        <div class="sports-options">
+            <a href="nba.html" class="sport-card">
+                <img src="images/nba.jpg" alt="NBA">
+                <p>NBA</p>
+            </a>
+            <a href="nfl.html" class="sport-card">
+                <img src="images/nfl.jpg" alt="NFL">
+                <p>NFL</p>
+            </a>
+            <a href="mlb.html" class="sport-card">
+                <img src="images/mlb.jpg" alt="MLB">
+                <p>MLB</p>
+            </a>
+            <a href="nhl.html" class="sport-card">
+                <img src="images/nhl.jpg" alt="NHL">
+                <p>NHL</p>
+            </a>
+            <a href="soccer.html" class="sport-card">
+                <img src="images/soccer.jpg" alt="Soccer">
+                <p>Soccer</p>
+            </a>
+        </div>
+    </section>
+</main>
+
+<!-- JavaScript for Sidebar Toggle and Sports Menu Toggle -->
+<script src="scripts/header.js"></script>
+    <script>
+        function toggleSidebar() {
+            const sidebar = document.getElementById("sidebar");
+            sidebar.classList.toggle("active");
+        }
+
+        function toggleSportsMenu() {
+            const sportsMenu = document.getElementById("sports-menu");
+            sportsMenu.classList.toggle("expanded");
+        }
+
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = "block";
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = "none";
+        }
+
+        function performSearch() {
+            const searchInput = document.getElementById("searchInput");
+            alert(`Searching for: ${searchInput.value}`);
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WATCH Sports - NHL Schedule</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="scripts/header.js" defer></script>
+    <script src="scripts/nhlData.js" defer></script>
+</head>
+<body>
+
+    <!-- Dynamic Header -->
+    <div id="header-container"></div>
+
+    <!-- Navigation Bar -->
+    <div class="sport-nav">
+        <nav class="sport-nav-links">
+            <a href="nhl.html">Home</a>
+            <a href="nhl_scores.html">Scores</a>
+            <a href="nhl_schedule.html" class="active">Schedule</a>
+            <a href="nhl_standings.html">Standings</a>
+        </nav>
+    </div>
+
+    <!-- Week Navigation -->
+    <div id="week-navigation" class="week-navigation">
+        <span onclick="changeWeek(1)">Week 1</span>
+        <span onclick="changeWeek(2)">Week 2</span>
+        <span onclick="changeWeek(3)">Week 3</span>
+        <span onclick="changeWeek(4)">Week 4</span>
+        <span onclick="changeWeek(5)">Week 5</span>
+        <span onclick="changeWeek('next')">Next &#10095;</span>
+    </div>
+
+    <!-- Schedule Section -->
+    <section id="schedule">
+        <h2>Simulated NHL Schedule</h2>
+        <div id="schedule-container">
+            <!-- JavaScript will dynamically populate the schedule -->
+        </div>
+    </section>
+   
+    <script src="scripts/header.js" defer></script>
+    <script src="scripts/nhlData.js"></script>
+    <script>
+        initSportData("nhl");
+    </script>
+
+</body>
+</html>
+

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WATCH Sports - Soccer Standings</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Header Placeholder -->
+    <div id="header-container"></div>
+
+    <!-- Soccer Navigation Bar -->
+    <nav class="sport-nav-links">
+        <a href="soccer.html">Home</a>
+        <a href="soccer_scores.html">Scores</a>
+        <a href="soccer_schedule.html">Schedule</a>
+        <a href="soccer_standings.html" class="active">Standings</a>
+    </nav>
+
+    <!-- Standings Section -->
+    <section id="standings">
+        <h2>Soccer Standings 2024</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Team</th>
+                    <th>W</th>
+                    <th>L</th>
+                    <th>D</th>
+                    <th>PTS</th>
+                </tr>
+            </thead>
+            <tbody id="standings-container">
+                <!-- JavaScript will dynamically populate standings -->
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Scripts -->
+    <script src="scripts/header.js"></script>
+    <script src="scripts/soccer_standings.js"></script>
+    <script>
+        initSportStandings();
+    </script>
+
+</body>
+</html>

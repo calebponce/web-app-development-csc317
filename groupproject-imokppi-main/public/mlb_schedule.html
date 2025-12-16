@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WATCH Sports - MLB Schedule</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Header Container (Dynamically Loaded) -->
+<div id="header-container"></div>
+
+<!-- Week Navigation -->
+<div id="week-navigation" class="week-navigation">
+    <span onclick="changeWeek(1)">Week 1</span>
+    <span onclick="changeWeek(2)">Week 2</span>
+    <span onclick="changeWeek(3)">Week 3</span>
+    <span onclick="changeWeek(4)">Week 4</span>
+    <span onclick="changeWeek(5)">Week 5</span>
+    <span onclick="changeWeek('next')">Next &#10095;</span>
+</div>
+
+<!-- Schedule Section -->
+<section id="schedule">
+    <h2>Simulated MLB Schedule</h2>
+    <div id="schedule-container">
+        <!-- JavaScript will populate schedule here -->
+    </div>
+</section>
+
+<!-- JavaScript for Header and MLB Schedule -->
+<script src="scripts/header.js"></script>
+<script src="scripts/mlbData.js"></script>
+<script>
+    initSportData("mlb"); // Initialize MLB schedule data
+</script>
+
+</body>
+</html>

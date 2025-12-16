@@ -1,0 +1,2190 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+  background-color: #f8f9fa;
+}
+
+/* Header and Navigation Bar */
+header {
+  background-color: #1d1e1f;
+  padding: 10px 20px;
+  color: #fff;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  width: 100px;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.main-nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 10px;
+  transition: background 0.3s;
+}
+
+.main-nav ul li a:hover,
+.main-nav ul li a.active {
+  border-bottom: 2px solid #f00; /* Red underline for active and hover links */
+}
+
+/* Welcome Section on Homepage */
+.welcome-section {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #fff;
+  margin: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.welcome-section h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.welcome-section p {
+  font-size: 16px;
+  color: #666;
+}
+
+/* Sports Links Section on Homepage */
+.sports-links {
+  text-align: center;
+  margin: 20px;
+}
+
+.sports-links h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.sports-options {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.sport-card {
+  text-align: center;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 150px;
+  text-decoration: none;
+  color: #333;
+  transition: transform 0.3s;
+}
+
+.sport-card img {
+  width: 100%;
+  height: auto;
+}
+
+.sport-card p {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.sport-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Featured Story Section on NBA Page */
+.featured-story {
+  position: relative;
+  margin: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.featured-image {
+  width: 100%;
+  height: auto;
+}
+
+.featured-content {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 15px;
+  border-radius: 4px;
+}
+
+.featured-content h2 {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.featured-content p {
+  font-size: 12px;
+  margin-top: 0;
+}
+
+/* Top Headlines Section on NBA Page */
+.top-headlines {
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  margin: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.top-headlines h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.top-headlines ul {
+  list-style: none;
+  font-size: 14px;
+}
+
+.top-headlines li {
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.top-headlines li:last-child {
+  border-bottom: none;
+}
+
+/* NBA Scores Section */
+.nba-scores {
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  margin: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nba-scores h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.game-day h4 {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #444;
+}
+
+.game {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+}
+
+.game-info {
+  max-width: 70%;
+}
+
+.game-info p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.additional-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.additional-info p {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.button {
+  padding: 8px 12px;
+  background-color: #0071bc;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 12px;
+  transition: background 0.3s;
+}
+
+.button:hover {
+  background-color: #0057a3;
+}
+
+/* NBA Standings Section */
+.nba-standings {
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  margin: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nba-standings h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.nba-standings table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.nba-standings th,
+.nba-standings td {
+  padding: 8px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.nba-standings th {
+  background-color: #f3f3f3;
+  font-weight: bold;
+}
+
+
+/* === NFL Page Specific Styles === */
+
+/* NFL Featured Story */
+.featured-story {
+  /* This section will look the same as the NBA page by default */
+}
+
+/* NFL Top Headlines */
+.top-headlines {
+  /* Uses the same styling as the NBA page */
+}
+
+/* NFL Scores Section */
+.nfl-scores {
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  margin: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nfl-scores h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.game-day h4 {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #444;
+}
+
+.game {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+}
+
+.game-info {
+  max-width: 70%;
+}
+
+.additional-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.button {
+  padding: 8px 12px;
+  background-color: #0071bc;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 12px;
+  transition: background 0.3s;
+}
+
+.button:hover {
+  background-color: #0057a3;
+}
+
+/* NFL Standings Section */
+.nfl-standings {
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  margin: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nfl-standings h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.nfl-standings table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.nfl-standings th,
+.nfl-standings td {
+  padding: 8px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.nfl-standings th {
+  background-color: #f3f3f3;
+  font-weight: bold;
+}
+
+/* === MLB Page Specific Styles === */
+
+/* MLB Featured Story */
+.featured-story {
+  /* Uses the same styling as the NBA and NFL featured story sections */
+}
+
+/* MLB Top Headlines */
+.top-headlines {
+  /* Uses the same styling as the NBA and NFL top headlines sections */
+}
+
+/* MLB Scores Section */
+.mlb-scores {
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  margin: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.mlb-scores h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.game-day h4 {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #444;
+}
+
+.game {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+}
+
+.game-info {
+  max-width: 70%;
+}
+
+.additional-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.button {
+  padding: 8px 12px;
+  background-color: #0071bc;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 12px;
+  transition: background 0.3s;
+}
+
+.button:hover {
+  background-color: #0057a3;
+}
+
+/* MLB Standings Section */
+.mlb-standings {
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  margin: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.mlb-standings h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.mlb-standings table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.mlb-standings th,
+.mlb-standings td {
+  padding: 8px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.mlb-standings th {
+  background-color: #f3f3f3;
+  font-weight: bold;
+}
+
+/* Top Bar Styling */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #333;
+  padding: 10px 20px;
+  color: #fff;
+}
+
+.menu-icon {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.logo {
+  width: 100px;
+}
+
+.top-bar-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.icon {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Bottom Sport Navigation Bar */
+.sport-nav {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #ddd;
+}
+
+.selected-sport {
+  font-weight: bold;
+  margin-right: 20px;
+}
+
+.sport-nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.sport-nav-links a {
+  color: #333;
+  text-decoration: none;
+  padding: 5px 0;
+  transition: color 0.3s;
+}
+
+.sport-nav-links a:hover,
+.sport-nav-links a:focus {
+  color: #c8102e; /* Red color on hover/focus */
+}
+
+.sport-nav-links a.active {
+  border-bottom: 2px solid #c8102e;
+  padding-bottom: 5px;
+}
+
+
+/* Sidebar Styling */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background-color: #333;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 1000;
+}
+
+.sidebar.active {
+  transform: translateX(0); /* Slide in */
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  background-color: #222;
+}
+
+.close-btn {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.sidebar-logo {
+  width: 120px;
+}
+
+.sidebar-menu {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.sidebar-menu a {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 0;
+  border-bottom: 1px solid #444;
+  transition: background 0.3s ease;
+}
+
+.sidebar-menu a:hover {
+  background-color: #444;
+}
+
+/* Top Bar Adjustments for Sidebar */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #333;
+  padding: 10px 20px;
+  color: #fff;
+}
+
+.menu-icon {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Sidebar Styling */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background-color: #333;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 1000;
+}
+
+.sidebar.active {
+  transform: translateX(0); /* Slide in */
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  background-color: #222;
+}
+
+.close-btn {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.sidebar-logo {
+  width: 120px;
+}
+
+.sidebar-menu {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.sidebar-link {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 0;
+  border-bottom: 1px solid #444;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.sidebar-link:hover {
+  background-color: #444;
+}
+
+/* Sports Menu (Hidden by Default) */
+.sports-menu {
+  display: none;
+  flex-direction: column;
+  padding-left: 20px;
+}
+
+.sports-menu a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 0;
+  border-bottom: 1px solid #555;
+  transition: background 0.3s ease;
+}
+
+.sports-menu a:hover {
+  background-color: #555;
+}
+
+/* Expand Sports Menu */
+.sports-menu.expanded {
+  display: flex; /* Show when expanded */
+}
+
+/* Sidebar Styling */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background-color: #333;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 1000;
+}
+
+.sidebar.active {
+  transform: translateX(0); /* Slide in */
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  background-color: #222;
+}
+
+.close-btn {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.sidebar-logo {
+  width: 120px;
+}
+
+.sidebar-menu {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.sidebar-link {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 0;
+  border-bottom: 1px solid #444;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.sidebar-link:hover {
+  background-color: #444;
+}
+
+/* Sports Menu (Hidden by Default) */
+.sports-menu {
+  display: none;
+  flex-direction: column;
+  padding-left: 20px;
+}
+
+.sports-menu a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 0;
+  border-bottom: 1px solid #555;
+  transition: background 0.3s ease;
+}
+
+.sports-menu a:hover {
+  background-color: #555;
+}
+
+/* Expand Sports Menu */
+.sports-menu.expanded {
+  display: flex; /* Show when expanded */
+}
+
+/* Sidebar Styling */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background-color: #333;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 1000;
+}
+
+.sidebar.active {
+  transform: translateX(0); /* Slide in */
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  background-color: #222;
+}
+
+.close-btn {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.sidebar-logo {
+  width: 120px;
+}
+
+.sidebar-menu {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.sidebar-link {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 0;
+  border-bottom: 1px solid #444;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.sidebar-link:hover {
+  background-color: #444;
+}
+
+/* Sports Menu (Hidden by Default) */
+.sports-menu {
+  display: none;
+  flex-direction: column;
+  padding-left: 20px;
+}
+
+.sports-menu a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 0;
+  border-bottom: 1px solid #555;
+  transition: background 0.3s ease;
+}
+
+.sports-menu a:hover {
+  background-color: #555;
+}
+
+/* Expand Sports Menu */
+.sports-menu.expanded {
+  display: flex; /* Show when expanded */
+}
+
+/* Top Bar Adjustments for Sidebar */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #333;
+  padding: 10px 20px;
+  color: #fff;
+}
+
+.menu-icon {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Bottom Sport Navigation Bar */
+.sport-nav {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #ddd;
+}
+
+.selected-sport {
+  font-weight: bold;
+  margin-right: 20px;
+}
+
+.sport-nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.sport-nav-links a {
+  color: #333;
+  text-decoration: none;
+  padding: 5px 0;
+  transition: color 0.3s;
+}
+
+.sport-nav-links a:hover,
+.sport-nav-links a:focus {
+  color: #c8102e; /* Red color on hover/focus */
+}
+
+.sport-nav-links a.active {
+  border-bottom: 2px solid #c8102e;
+  padding-bottom: 5px;
+}
+
+/* NFL Page Styles */
+
+/* Live Game Section */
+.live-game {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+.team-info {
+  text-align: center;
+  font-size: 20px;
+}
+
+.team-name {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.team-score {
+  font-size: 24px;
+  color: #c8102e;
+}
+
+.game-details {
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Featured Story Section */
+.featured-story {
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 20px 0;
+}
+
+.featured-image {
+  width: 100%;
+  height: auto;
+}
+
+.featured-content {
+  padding: 15px;
+}
+
+.featured-content h2 {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.additional-links {
+  display: flex;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.additional-links a {
+  color: #0071bc;
+  text-decoration: none;
+}
+
+.additional-links a:hover {
+  text-decoration: underline;
+}
+
+/* Top Headlines Section */
+.top-headlines {
+  margin: 20px 0;
+}
+
+.top-headlines h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.top-headlines ul {
+  list-style: none;
+  padding: 0;
+}
+
+.top-headlines ul li {
+  margin: 8px 0;
+}
+
+.top-headlines ul li a {
+  color: #333;
+  text-decoration: none;
+}
+
+.top-headlines ul li a:hover {
+  color: #c8102e;
+}
+
+/* NFL Scores Page Styles */
+
+/* Scores Navigation Section */
+.scores-nav {
+  text-align: center;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #ddd;
+}
+
+.scores-nav h2 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.week-navigation {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.week-navigation a {
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.week-navigation a.active {
+  color: #c8102e;
+  border-bottom: 2px solid #c8102e;
+  padding-bottom: 5px;
+}
+
+/* Game Day Section */
+.game-day {
+  margin: 20px 0;
+  padding: 0 20px;
+}
+
+.game-day h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Game Details */
+.game {
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.teams {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.team-name {
+  width: 45%;
+  text-align: left;
+}
+
+.team-score {
+  width: 10%;
+  text-align: right;
+}
+
+.game-details {
+  font-size: 14px;
+  color: #666;
+  margin-top: 5px;
+}
+
+.additional-details {
+  font-size: 14px;
+  color: #333;
+  margin-top: 5px;
+}
+
+/* NFL Schedule Page Styles */
+
+/* Schedule Navigation Section */
+.schedule-nav {
+  text-align: center;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #ddd;
+}
+
+.schedule-nav h2 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.week-navigation {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.week-navigation a {
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.week-navigation a.active {
+  color: #c8102e;
+  border-bottom: 2px solid #c8102e;
+  padding-bottom: 5px;
+}
+
+/* Game Day Section */
+.game-day {
+  margin: 20px 0;
+  padding: 0 20px;
+}
+
+.game-day h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Schedule Table */
+.schedule-table {
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.game {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.game:last-child {
+  border-bottom: none;
+}
+
+.matchup {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.matchup span.live {
+  color: #c8102e;
+  font-size: 14px;
+  margin-left: 5px;
+}
+
+.details {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: #666;
+  margin-top: 5px;
+}
+
+.details a {
+  color: #0071bc;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.details a:hover {
+  text-decoration: underline;
+}
+
+/* Styling for the Main Content */
+#scores-container, #schedule-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+}
+
+.score-card, .schedule-card {
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.score-card p, .schedule-card p {
+  margin: 5px 0;
+}
+
+/* Top Navigation and Nav Links */
+.top-bar {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #333;
+  color: #fff;
+}
+
+.sport-nav {
+  background-color: #f8f9fa;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.sport-nav-links a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #333;
+}
+
+.sport-nav-links a.active {
+  color: #c8102e;
+  font-weight: bold;
+  border-bottom: 2px solid #c8102e;
+}
+
+.week-navigation {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  padding: 15px;
+  background-color: #f8f9fa;
+}
+
+.week-navigation span {
+  cursor: pointer;
+  padding: 5px 10px;
+  font-weight: bold;
+}
+
+.week-navigation span:hover {
+  color: #c8102e;
+}
+
+#scores-container, #schedule-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+}
+
+.score-card, .schedule-card {
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Styling for Scores and Schedule */
+#scores-container, #schedule-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+}
+
+.score-card, .schedule-card {
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.score-card p, .schedule-card p {
+  margin: 5px 0;
+}
+
+/* Week Navigation */
+.week-navigation {
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  background-color: #f1f1f1;
+}
+
+.week-navigation span {
+  cursor: pointer;
+  padding: 5px 10px;
+  font-weight: bold;
+}
+
+.week-navigation span:hover {
+  color: #c8102e;
+  text-decoration: underline;
+}
+
+/* Styling for Scores and Schedule */
+#scores-container, #schedule-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+}
+
+.score-card, .schedule-card {
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.score-card p, .schedule-card p {
+  margin: 5px 0;
+}
+
+/* Week Navigation */
+.week-navigation {
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  background-color: #f1f1f1;
+}
+
+.week-navigation span {
+  cursor: pointer;
+  padding: 5px 10px;
+  font-weight: bold;
+}
+
+.week-navigation span:hover {
+  color: #c8102e;
+  text-decoration: underline;
+}
+
+/* General Styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+.top-bar img.logo {
+  width: 100px;
+  margin: 10px;
+}
+
+.sport-nav {
+  background-color: #333;
+  padding: 10px;
+}
+
+.sport-nav-links a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.sport-nav-links a.active {
+  color: #c8102e;
+  font-weight: bold;
+}
+
+/* Standings Header */
+.standings-header {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.standings-header h2 {
+  font-size: 24px;
+}
+
+.standings-navigation span {
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.standings-navigation span.active-tab {
+  color: #c8102e;
+  font-weight: bold;
+  border-bottom: 2px solid #c8102e;
+}
+
+.standings-filter button,
+.standings-filter select {
+  margin: 0 10px;
+  padding: 5px 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.standings-filter button.active-filter {
+  background-color: #c8102e;
+  color: white;
+  border: none;
+  font-weight: bold;
+}
+
+/* Standings Table */
+.standings-table {
+  padding: 20px;
+}
+
+.standings-table h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.standings-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.standings-table th,
+.standings-table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+  font-size: 14px;
+}
+
+.standings-table th {
+  background-color: #f1f1f1;
+  font-weight: bold;
+}
+
+.standings-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.standings-table tbody th {
+  background-color: #e5e5e5;
+  text-align: left;
+  font-weight: bold;
+  padding-left: 15px;
+}
+
+/* Standings Table */
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 16px;
+}
+
+.standings-table th,
+.standings-table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.standings-table th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+}
+
+.standings-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+
+/* Top Bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #333;
+}
+
+.top-bar .logo {
+  width: 100px;
+}
+
+.hamburger-menu {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger-menu .bar {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  margin: 4px 0;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  display: none; /* Hidden by default */
+  position: absolute;
+  top: 60px; /* Adjust based on top bar height */
+  left: 0;
+  width: 100%;
+  background-color: #333;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.dropdown-menu a {
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.dropdown-menu a:hover {
+  background-color: #444;
+}
+
+/* Show dropdown when menu is open */
+.dropdown-menu.show {
+  display: flex;
+}
+
+/* Top Bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #333;
+}
+
+.top-bar-left {
+  display: flex;
+  align-items: center;
+}
+
+.top-bar-right {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 100px;
+  margin-left: 10px;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  margin-left: 15px;
+}
+
+/* Hamburger Menu */
+.hamburger-menu {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.hamburger-menu .bar {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  margin: 4px 0;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  display: none; /* Hidden by default */
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100%;
+  background-color: #333;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.dropdown-menu a {
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.dropdown-menu a:hover {
+  background-color: #444;
+}
+
+.dropdown-menu.show {
+  display: flex;
+}
+
+/* Header with Logo and Hamburger Menu */
+.header {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #333;
+}
+
+.logo {
+  width: 100px;
+  margin-left: 10px;
+}
+
+.hamburger-menu {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.hamburger-menu .bar {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  margin: 4px 0;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  display: none; /* Hidden by default */
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100%;
+  background-color: #333;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 0;
+  z-index: 1000;
+}
+
+.dropdown-menu a {
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.dropdown-menu a:hover {
+  background-color: #444;
+}
+
+.dropdown-menu.show {
+  display: flex;
+}
+
+/* Sport Navigation Bar */
+.sport-nav {
+  background-color: #444;
+  padding: 10px 0;
+  text-align: center;
+}
+
+.sport-nav-links a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+.sport-nav-links a.active {
+  color: #c8102e;
+  font-weight: bold;
+}
+
+/* NBA Home Content */
+#nba-home {
+  padding: 20px;
+}
+
+.featured-story {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  background-color: white;
+}
+
+.featured-header {
+  background-color: #f2f2f2;
+  padding: 5px 15px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #666;
+  border-bottom: 1px solid #ddd;
+}
+
+.featured-image {
+  width: 100%;
+  height: auto;
+}
+
+.headline-content {
+  padding: 15px;
+}
+
+.headline-content h2 {
+  font-size: 24px;
+  margin: 0;
+  color: #333;
+}
+
+.headline-content p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #666;
+}
+
+.author-info {
+  display: block;
+  margin-top: 8px;
+  color: #999;
+  font-size: 14px;
+}
+
+/* News List */
+.nba-content {
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.nba-content h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.news-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.news-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 16px;
+}
+
+.news-list li:last-child {
+  border-bottom: none;
+}
+
+/* Header with Logo and Hamburger Menu */
+.header {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #333;
+}
+
+.logo {
+  width: 100px;
+  margin-left: 10px;
+}
+
+.hamburger-menu {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.hamburger-menu .bar {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  margin: 4px 0;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  display: none; /* Hidden by default */
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100%;
+  background-color: #333;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 0;
+  z-index: 1000;
+}
+
+.dropdown-menu a {
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.dropdown-menu a:hover {
+  background-color: #444;
+}
+
+.dropdown-menu.show {
+  display: flex;
+}
+
+/* Sport Navigation Bar */
+.sport-nav {
+  background-color: #444;
+  padding: 10px 0;
+  text-align: center;
+}
+
+.sport-nav-links a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+.sport-nav-links a.active {
+  color: #c8102e;
+  font-weight: bold;
+}
+
+/* NBA Home Content */
+#nba-home {
+  padding: 20px;
+}
+
+.featured-story {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  background-color: white;
+}
+
+.featured-header {
+  background-color: #f2f2f2;
+  padding: 5px 15px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #666;
+  border-bottom: 1px solid #ddd;
+}
+
+.featured-image {
+  width: 100%;
+  height: auto;
+}
+
+.headline-content {
+  padding: 15px;
+}
+
+.headline-content h2 {
+  font-size: 24px;
+  margin: 0;
+  color: #333;
+}
+
+.headline-content p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #666;
+}
+
+.author-info {
+  display: block;
+  margin-top: 8px;
+  color: #999;
+  font-size: 14px;
+}
+
+/* News List */
+.nba-content {
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.nba-content h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.news-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.news-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 16px;
+}
+
+.news-list li:last-child {
+  border-bottom: none;
+}
+
+/* Center the schedule container */
+#schedule-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto; /* Center horizontally */
+  padding: 20px;
+  max-width: 800px; /* Optional: Set a max width for consistent layout */
+}
+
+/* General container styling for both schedules */
+#schedule-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center content horizontally */
+  justify-content: center; /* Center content vertically if necessary */
+  margin: 0 auto; /* Horizontally center the container */
+  padding: 20px;
+  max-width: 800px; /* Optional: Limit maximum width */
+}
+
+/* Style for individual schedule cards */
+.schedule-card {
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 10px 0;
+  width: 100%; /* Match the width of the container */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center; /* Center text inside the card */
+}
+
+/* General container styling for both schedules */
+#schedule-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center content horizontally */
+  justify-content: center; /* Center content vertically if necessary */
+  margin: 0 auto; /* Horizontally center the container */
+  padding: 20px;
+  max-width: 800px; /* Optional: Limit maximum width */
+}
+
+/* Style for individual schedule cards */
+.schedule-card {
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 10px 0;
+  width: 100%; /* Match the width of the container */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center; /* Center text inside the card */
+}
+
+/* Top Bar Styling */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #0073e6;
+  color: white;
+}
+
+/* Menu Container for Logo and Hamburger */
+.menu-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* WATCH Logo */
+.logo {
+  height: 40px;
+  cursor: pointer;
+}
+
+/* Hamburger Menu */
+.hamburger-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger-menu .bar {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+}
+
+/* Dropdown Menu */
+#dropdown-menu {
+  display: none;
+  flex-direction: column;
+  background-color: #f1f1f1;
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100%;
+  border-top: 1px solid #ddd;
+  z-index: 100;
+}
+
+#dropdown-menu a {
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #0073e6;
+  border-bottom: 1px solid #ddd;
+  transition: background-color 0.3s ease;
+}
+
+#dropdown-menu a:hover {
+  background-color: #e6e6e6;
+}
+
+/* Show Dropdown Menu */
+#dropdown-menu.show {
+  display: flex;
+}
+
+/* Sport Navigation Bar */
+.sport-nav {
+  background-color: #f1f1f1;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.sport-nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.sport-nav-links a {
+  text-decoration: none;
+  color: #0073e6;
+  font-size: 1em;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.sport-nav-links a:hover,
+.sport-nav-links a.active {
+  background-color: #0073e6;
+  color: white;
+}
+
+/* Standings Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 1em;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+th {
+  background-color: #f1f1f1;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f4f4f4;
+}
+
+tbody tr:hover {
+  background-color: #e8e8e8;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 20px;
+  color: #333;
+}
+
+/* Modal Background */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed;
+  z-index: 1000; /* Above everything */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+}
+
+/* Modal Content */
+.modal-content {
+  background-color: #fff;
+  margin: 15% auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 60%; /* Adjust as needed */
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Close Button */
+.modal .close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.modal .close:hover,
+.modal .close:focus {
+  color: #000;
+}
+
+/* Input and Button Styling */
+.modal-content input[type="text"],
+.modal-content input[type="password"] {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.modal-content button {
+  background-color: #007BFF;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.modal-content button:hover {
+  background-color: #0056b3;
+}
+
+/* Signup Link */
+.modal-content a {
+  color: #007BFF;
+  text-decoration: none;
+}
+
+.modal-content a:hover {
+  text-decoration: underline;
+}
+
+/* Top Bar Icons */
+.top-bar-icons {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* Align icons to the right */
+  padding: 10px;
+}
+
+.top-bar-icons .icon {
+  font-size: 24px; /* Adjust icon size */
+  margin: 0 10px; /* Add space between icons */
+  cursor: pointer; /* Make icons clickable */
+  color: #333; /* Default color */
+}
+
+.top-bar-icons .icon:hover {
+  color: #007BFF; /* Highlight color on hover */
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WATCH Sports - NBA Standings</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Header Container (Dynamically Loaded) -->
+<div id="header-container"></div>
+
+<!-- NBA Navigation Bar -->
+    <nav class="sport-nav-links">
+        <a href="nba.html">Home</a>
+        <a href="nba_scores.html">Scores</a>
+        <a href="nba_schedule.html">Schedule</a>
+        <a href="nba_standings.html" class="active">Standings</a>
+    </nav>
+</div>
+
+<!-- Standings Header -->
+<div class="standings-header">
+    <h2>NBA Standings 2024</h2>
+    <div class="standings-navigation">
+        <span class="active-tab">Standings</span>
+        <span>Playoff</span>
+        <span>Expanded</span>
+        <span>Vs. Division</span>
+    </div>
+    <div class="standings-filter">
+        <button>League</button>
+        <button>Conference</button>
+        <button class="active-filter">Division</button>
+        <select>
+            <option>2024</option>
+            <option>2023</option>
+        </select>
+        <select>
+            <option>Regular Season</option>
+            <option>Playoffs</option>
+        </select>
+    </div>
+</div>
+
+<!-- Standings Table -->
+<section id="nba-standings">
+    <div id="standings-container">
+        <!-- JavaScript will dynamically populate standings here -->
+    </div>
+</section>
+
+<!-- JavaScript for Header and Standings -->
+<script src="scripts/header.js"></script>
+<script src="scripts/nba_standings.js"></script>
+<script>
+    initStandings(); // Initialize NBA standings data
+</script>
+
+</body>
+</html>
